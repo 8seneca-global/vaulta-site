@@ -2,5 +2,5 @@
    Nothing else needs to change: the home pages and /get/ read this file. A store with no url is treated as not live. */
 window.VAULTA_STORES = {
   ios: { live: false, url: 'https://apps.apple.com/app/id6852159695' }, // same id as APP in scripts/store/apple.mjs
-  android: { live: false, url: 'https://play.google.com/store/apps/details?id=com.eightseneca.vaulta' },
+  android: { live: true, url: 'https://play.google.com/store/apps/details?id=com.eightseneca.vaulta' },
 };

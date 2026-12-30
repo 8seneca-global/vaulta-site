@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://8seneca-global.github.io/vaulta-site/sitemap.xml
+Sitemap: https://vaulta.8seneca.com/sitemap.xml
